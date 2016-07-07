@@ -15,7 +15,11 @@ done
 
 Here is an example. This loop with show the names of each Nifti file inside the folder:
 
+Script
+
 ```
+#!/bin/bash
+
 for file in *.nii.gz;
 
 do
@@ -27,6 +31,8 @@ done
 ```
 
 or 
+
+Terminal
 
 `for file in *.nii.gz; do echo ${file}; done`
 
