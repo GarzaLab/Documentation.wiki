@@ -1,5 +1,8 @@
 The simplest loop you can do in bash scripts or in the terminal. Remember that in scripts you don't need to use `;`, just push ENTER. To write the loop in the terminal you do need `;` for every break.
 
+To run the loop in `terminal` just click ENTER. To create a script use `textedit` in Ubuntu or `nano` in the terminal. Save the script with the suffix `sh` as in `script.sh`. To run the script, use `terminal` and write `$> bash script.sh`.
+
+
 ```
 for {variable} in {variable value};
 
