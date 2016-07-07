@@ -41,7 +41,11 @@ Terminal
 
 To use variable values inside a text file, such as a list of subjects (i.e. AD_005, HC_010), you can do a text file with one column and many rows, each with the value. Then:
 
+Script
+
 ```
+#!/bin/bash
+
 cat list.txt | while read file;
 
 do 
@@ -51,3 +55,9 @@ echo ${file}
 done
 
 ```
+
+or
+
+Terminal
+
+`cat list.txt | while read file; do echo ${file}; done`
