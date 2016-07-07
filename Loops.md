@@ -61,3 +61,7 @@ or
 Terminal
 
 `cat list.txt | while read file; do echo ${file}; done`
+
+--
+
+Eduardo
