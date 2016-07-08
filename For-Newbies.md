@@ -13,3 +13,5 @@ It is your responsibility to install the software yourself.
 
 * [MRtrix](http://www.mrtrix.org/)
 
+* [CONN Toolbox](https://www.nitrc.org/projects/conn/)
+
