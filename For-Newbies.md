@@ -5,6 +5,8 @@ Depends on what you are doing you will need to download different software of an
 
 It is your responsibility to install the software yourself. 
 
+* [DCM2NII](https://www.nitrc.org/projects/dcm2nii/)
+
 * [SPM](http://www.fil.ion.ucl.ac.uk/spm/)
 
 * [FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
