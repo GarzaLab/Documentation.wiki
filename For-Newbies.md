@@ -5,8 +5,11 @@ Depends on what you are doing you will need to download different software of an
 
 It is your responsibility to install the software yourself. 
 
-[SPM](http://www.fil.ion.ucl.ac.uk/spm/)
-[FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
-[AFNI](https://afni.nimh.nih.gov/afni)
-[MRtrix](http://www.mrtrix.org/)
+* [SPM](http://www.fil.ion.ucl.ac.uk/spm/)
+
+* [FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
+
+* [AFNI](https://afni.nimh.nih.gov/afni)
+
+* [MRtrix](http://www.mrtrix.org/)
 
