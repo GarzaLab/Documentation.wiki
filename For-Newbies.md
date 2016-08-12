@@ -25,4 +25,4 @@ All DICOM raw data must be anonymized in a new separate DICOM_ANON folder with t
 Example:
 `/media/INP/project_addiction/data/dicom_anon/036/t1`
 
-To anonymize Dicoms, use this python script [https://github.com/chop-dbhi](https://github.com/chop-dbhi)
+To anonymize Dicoms, use this python script [https://github.com/chop-dbhi](https://github.com/chop-dbhi), then you can use or change my script [https://github.com/GarzaLab/script_examples/blob/master/dicomanon.sh](https://github.com/GarzaLab/script_examples/blob/master/dicomanon.sh)
