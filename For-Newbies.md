@@ -17,3 +17,12 @@ It is your responsibility to install the software yourself.
 
 * [CONN Toolbox](https://www.nitrc.org/projects/conn/)
 
+
+All DICOM raw data must be kept in a separate folder and must not be used.
+All DICOM raw data must be anonymized in a new separate DICOM_ANON folder with this structure:
+`/root/data/dicom_anon/subject_id/sequence`
+
+Example:
+`/media/INP/project_addiction/data/dicom_anon/036/t1`
+
+To anonymize Dicoms, use this python script [https://github.com/chop-dbhi](https://github.com/chop-dbhi)
