@@ -1,0 +1,1 @@
+# How to convert DICOM files to BIDS format
