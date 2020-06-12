@@ -21,3 +21,4 @@ Example:
 ```
 brkraw gui --ignore-rescale -i 20191018_141708_B03GarzaAlcohol_I2BA_003_1_1 -o ../Model20p_bids/
 ```
+
