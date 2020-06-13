@@ -1,4 +1,4 @@
-### Welcome to the LANIREM.
+### Welcome to the Neurimaging & Psychiatry Lab (GarzaLab).
 
 The manual was developed by me, Eduardo Garza, lab PI. 
 
