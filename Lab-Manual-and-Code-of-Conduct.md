@@ -27,3 +27,20 @@ The lab holds itself to several core values:
 * Honesty: We value honesty in all of our work and communications, even when this is difficult.
 * Independence: It is important that we take ownership of our individual projects. We are able to work independently, but importantly feel secure to ask questions when help is required.
 * Team Work: Although we are all working on independent projects, they all map on to our lab’s mission. We are therefore a **team**, and as such help and support each other as much as possible. We meet regularly, and provide open, honest, and respectful feedback on each other’s work.
+
+## Expectations
+
+We expect each other to:
+
+* Push the envelope of scientific discovery & personal excellence.
+* Do work we are proud of individually and as a group.
+* Do work that others will care about.
+* Double-check our work. Being a little obsessive is essential to good science.
+* Be supportive of our lab-mates. We are a team.
+* Work independently when we can, but ask for help when we need it.
+* Communicate honestly, especially when it is difficult (e.g., share our mistakes).
+* Share our knowledge. Mentorship takes many forms.
+* Respect each other’s strengths, weaknesses, and differences. Diversity is to be celebrated.
+* Respect all types of people and beliefs.
+
+
