@@ -7,8 +7,9 @@ Visit the [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentati
 
 ### [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentation/wiki/Lab-Manual-and-Code-of-Conduct)
 
+## Quick Reference
 
-
+### [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentation/wiki/Lab-Manual-and-Code-of-Conduct)
 
 
 --
