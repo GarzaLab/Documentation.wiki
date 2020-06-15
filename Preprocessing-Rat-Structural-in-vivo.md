@@ -11,14 +11,27 @@ This preprocessing will prepare the data for the MBM pydpiper aka Deformation Br
 
 ## Bruker to NIFTI  BIDS format
 
-We use the app `brkraw` from this URL.
+We use the app `brkraw` from this [URL](https://brkraw.github.io/docs/gs_bids.html).
 
-You need to download all folders from the experiment to one single folder.
-Then, I advice you check each folder, to be sure you have all the data. To do this, use the `brkraw gui`. It is important to use the flag `--ignore-rescale` for all our data.
+You need to download all raw folders from the experiment to one single folder or ZIP file. Make a folder for your `bids` output.
+
+I advice you check each raw folder, to be sure you have all the data. To do this, use the `brkraw gui`. It is important to use the flag `--ignore-rescale` for all our data.
 
 Example:
 
 ```
-brkraw gui --ignore-rescale -i 20191018_141708_B03GarzaAlcohol_I2BA_003_1_1 -o ../Model20p_bids/
+brkraw gui --ignore-rescale -i raw/20191018_141708_B03GarzaAlcohol_I2BA_003_1_1 -o Model20p_bids
 ```
+
+After checking your data, run the `bids_helper`, edit the XLSX and JSON files then run `bids_converter`.
+
+Example:
+
+```
+brkraw bids_helper -j 20191018_141708_B03GarzaAlcohol_I2BA_003_1_1 Model20p_bids
+```
+
+You will get 2 files on the `$PWD` folder, `Model20p_bids.xlsx` and `Model20p_bids.json`
+
+
 
