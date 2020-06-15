@@ -11,7 +11,7 @@ Visit the [Lab Manual & Code of Conduct](https://github.com/GarzaLab/Documentati
 
 |Rats | Mice | Humans
 |-----|------|-------
-|Book the scanner
+|Bruker 7T|Bruker 7T|Neuroimaging Unit
 |[In-vivo - Preprocessing](https://github.com/GarzaLab/Documentation/wiki/Preprocessing-Rat-Structural-in-vivo)|-------|------
 
 
