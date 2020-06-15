@@ -28,10 +28,20 @@ After checking your data, run the `bids_helper`, edit the XLSX and JSON files th
 Example:
 
 ```
-brkraw bids_helper -j 20191018_141708_B03GarzaAlcohol_I2BA_003_1_1 Model20p_bids
+brkraw bids_helper -j raw Model20p_bids
 ```
 
-You will get 2 files on the `$PWD` folder, `Model20p_bids.xlsx` and `Model20p_bids.json`
+You will get 2 files on the `$PWD` folder, `Model20p_bids.xlsx` and `Model20p_bids.json`. Edit the XLSX to fit your data. The columns you need to edit are: `SubjID`, `SessID`, `task` (if you have fMRI), `modality`. For `SubjID` you will always get the prefix `sub-`, keep that in mind. `SessID` can be anything numbers or letters. `task` and `modality` must adhere to [BIDS Data Structure](https://bids-specification.readthedocs.io/en/stable/). You can modify other columns, just leave `RawData` untouched. 
+
+Once the XLSX file is modified, if you have fMRI you will have to go to the JSON and modify the `task` from there. 
+
+After this, now you can run the `bids_convert` to convert all files to NIFTI in neat BIDS format.
+
+Example:
+
+```
+brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw Model20p_bids.xlsx
+```
 
 
 
