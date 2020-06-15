@@ -10,11 +10,18 @@ This manual was inspired by other similar works for example the [Grange-Lab manu
 
 ## Mentoring strategy (thesis students)
 
-Speaking for myself (Eduardo), I will be a guide to all my students in a flexible environment with shared responsibility. Guidance means I will give you the tools to LEARN and DO by yourself. I will stir your research work while giving you space for your own stirring, and provide necessary bibliography, tutorials, papers, suggestions, etc. We will meet 1-on-1 at least once a month for updates, and I will be available by Telegram or email for anything. You can always ask me anything, as well as to meet with you if you think it is needed. That said, I will mostly point you in the right direction and you have to learn and do by yourself in a flexible environment. This doesn't mean I won't teach you, but I will make you think about everything you do. In time, the idea is that you: 1) **learn** how to **learn** science, 2) that you do not rely on me to do your research, and that 3) in the future you can work as an independent researcher in a team. I have your back, but you will do the heavy lifting for your project.
+Speaking for myself (Eduardo), I will be a guide to all my students in a flexible environment with shared responsibility. Guidance means I will give you the tools to **LEARN** and **DO** by yourself. I will stir your research work while giving you space for your own stirring, and provide necessary bibliography, tutorials, papers, suggestions, etc. We will meet 1-on-1 at least once a month for updates, and I will be available by Telegram or email for anything. You can always ask me anything, as well as to meet with you if you think it is needed. 
 
-Not all students are the same, therefore I will consider who needs more stirring and flexibility, and who needs very little of both. This is also why I screen my possible students, not everyone can manage flexibility and require micro-management that I cannot provide. I am also very considerate of personal situations and will always put your wellbeing ahead of work. 
+That said, I will not micromanage you. Mostly I will **point you in the right direction** and you have to learn and do by yourself in a flexible environment. This doesn't mean I won't teach you, but I won't just GIVE you the answer. It is better if you find your own answers, I will just tell you where to look to make it is easier. In time, the idea is that you: 1) **learn** how to **learn** science, 2) become a good **problem solver**, 3) that you do not rely on me to do your research, and that 4) in the future you can work as an independent researcher in a team. I have your back, but you will do the heavy lifting for your project. 
 
-To me, all students are future colleagues and I will treat you in that manner.
+Research is also about **solving problems** creatively. This means you need to become a **problem solver** which entails: 1) thinking hard about problems and solutions, 2) searching for information, 3) knowing who and how to ask for help, 4) failing, 5) trying again, 6) repeating 4 and 5, and 7) find your solution within a team.
+
+Research is seldom an individual endeavour, therefore collaborations between students and other researchers is something you will learn. You need to become a good collaborator as well.  
+
+Not all students are the same, therefore I will consider who needs more stirring and flexibility, and who needs very little of both. This is also why I screen my possible students, not everyone can manage flexibility. I am also very considerate of personal situations and will always put your wellbeing ahead of work. 
+
+Guess what? I don't know everything, I'm always learning and you should too. This means **you** may also be my teacher during your studies, so don't be surprised. To me, all my students are future colleagues and I will treat you in that manner.
+
 
 ## Core values
 
