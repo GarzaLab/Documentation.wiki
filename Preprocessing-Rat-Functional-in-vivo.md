@@ -7,6 +7,6 @@ The format for RABIES is [here](https://github.com/CoBrALab/RABIES), check what 
 Example:
 
 ```
-sudo docker run -it --rm -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/data:/nii_inputs:ro -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/derivatives/rabies:/outputs gabdesgreg/rabies:latest /nii_inputs /outputs --bids_input -r light_SyN --tpattern seq --TR 2.1s
+sudo docker run -it --rm -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/data:/nii_inputs:ro -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/derivatives/rabies:/outputs gabdesgreg/rabies:latest /nii_inputs /outputs --tpattern seq --TR 2.1s --apply_despiking
 ```
 
