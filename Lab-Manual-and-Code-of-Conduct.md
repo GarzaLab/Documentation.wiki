@@ -16,7 +16,7 @@ This is my philosophy: "You learn something by doing it yourself, by asking ques
 
 Speaking for myself (Eduardo), I will be a guide to all my students in a flexible environment with shared responsibility. 
 
-* **Guidance** means I will give you the tools to **LEARN** and **DO** by yourself. I will stir your research work while giving you space for your own stirring, and provide necessary bibliography, tutorials, papers, suggestions, etc. We will meet 1-on-1 at least once a month for updates, and I will be available by Telegram or email for anything. You can always ask me anything, as well as to meet with you if you think it is needed. 
+* **Guidance** means I will give you the tools to **LEARN** and **DO** by yourself. I will steer your research work while giving you space for your own steering, and provide necessary bibliography, tutorials, papers, suggestions, etc. We will meet 1-on-1 at least once a month for updates, and I will be available by Telegram or email for anything. You can always ask me anything, as well as to meet with you if you think it is needed. 
 * **Flexible environment** means, unless told otherwise, you will have a flexible schedule. You will decide **how** and **where** to work, but you will also be responsible for these decisions. I prefer you to focus on advancing on **goals** and meeting **deadlines** rather than being present on the lab. The secret for this will be just to be **responsible** for your actions. If in doubt, just ask me before deciding things. 
 
 * **Shared responsibility** means we are both responsible for your project and thesis, however the greater responsibility is yours. You need to keep me in the loop of things happening around you in case I need to intervene (Good and bad things). I have your back, but you will do the heavy lifting for your project. 
@@ -38,7 +38,7 @@ Research is also about **solving problems** creatively. This means you need to b
 
 Research is seldom an individual endeavour, hence collaborations between students and other researchers is something you need to learn. You need to become a good collaborator as well.  
 
-Not all students are the same, therefore I will consider who needs more stirring and flexibility, and who needs very little of both. I am also very considerate of personal situations and will always put your wellbeing ahead of work. 
+Not all students are the same, therefore I will consider who needs more steering and flexibility, and who needs very little of both. I am also very considerate of personal situations and will always put your wellbeing ahead of work. 
 
 Guess what? **I don't know everything**, I'm always learning and you should too. This means you may also become my teacher during your studies, so don't be surprised. To me, all my students are future colleagues and I will treat you in that manner.
 
