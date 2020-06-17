@@ -1,4 +1,4 @@
-### Welcome to the Neurimaging & Psychiatry Lab (GarzaLab).
+### Welcome to the Neuroimaging & Psychiatry Lab (GarzaLab).
 
 This manual was developed by me, Eduardo Garza, lab PI. 
 
@@ -7,6 +7,8 @@ It is intended to be a beginners guide into the lab and to provide my vision of 
 ALL lab members will be expected to read this lab manual. It may update with time.
 
 This manual was inspired by other similar works for example the [Grange-Lab manual](https://bookdown.org/JimGrange/Grange-lab-manual/intro.html). This manual is licence under a [CC Attribution 4.0 Licence](https://creativecommons.org/licenses/by/4.0/).
+
+This is our website [Neuroimaging & Psychiatry Lab](https://garzalab.github.io/). Make sure to send me your picture to add you as a student.
 
 ## Mentoring strategy for thesis students.
 
