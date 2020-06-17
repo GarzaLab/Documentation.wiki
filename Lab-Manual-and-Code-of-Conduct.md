@@ -123,8 +123,8 @@ As well as the above, I expect PhD students to:
 2. In Year 2, challenge some of my instructions & start to tell me what you’re doing
 3. In Year 3+, take full ownership
 * Consider contributing to teaching where possible, but especially if you wish to pursue an academic career post-PhD. Some options could be:
-1. Lead Year 1 seminars
-2. Teach Year 1 statistics labs
+1. Lead seminars
+2. Teach in my courses
 3. Co-supervise Bachelor and Master student projects.
 
 
