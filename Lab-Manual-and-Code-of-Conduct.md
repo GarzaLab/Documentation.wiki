@@ -102,15 +102,15 @@ As well as the above, I expect Master students to:
 * Pre-register your study at the Open Science Framework or similar framework.
 * Develop & communicate clear instructions to help me program your experimental with you. Take an active interest in how the experiment is done.
 * Learn to program:
-> Learn the statistical programming language R using R Studio.
-> Learn how to use RMarkdown, and eventually writing your reports this way.
-> Understand that there is a steep learning curve associated with all of the above, but that you will be better off for having learned them.
+1. Learn the statistical programming language R using R Studio.
+2. Learn how to use RMarkdown, and eventually writing your reports this way.
+3. Understand that there is a steep learning curve associated with all of the above, but that you will be better off for having learned them.
 * Take the lead on data preparation and analysis.
 * Share your data & analysis publicly. I'll tell you how as this changes everyday.
 * Develop a healthy work–life balance.
-> Take time off regularly, guilt-free. I will do the same.
-> Practice self-care
-> Realize there are times for pulling all-nighters, and times for not coming into work and having some fun.
+1. Take time off regularly, guilt-free. I will do the same.
+2. Practice self-care
+3. Realize there are times for pulling all-nighters, and times for not coming into work and having some fun.
 
 ### PhD Students
 As well as the above, I expect PhD students to:
@@ -119,12 +119,12 @@ As well as the above, I expect PhD students to:
 * Develop a line of dissertation research leading to publishable output (conferences and journal papers).
 * Seek out and apply for fellowship and awards (including travel awards for conference attendance etc.).
 * Develop as an independent scientist:
-> In Year 1, be guided by my instructions
-> In Year 2, challenge some of my instructions & start to tell me what you’re doing
-> In Year 3+, take full ownership
+1. In Year 1, be guided by my instructions
+2. In Year 2, challenge some of my instructions & start to tell me what you’re doing
+3. In Year 3+, take full ownership
 * Consider contributing to teaching where possible, but especially if you wish to pursue an academic career post-PhD. Some options could be:
-> Lead Year 1 seminars
-> Teach Year 1 statistics labs
-> Co-supervise Bachelor and Master student projects.
+1. Lead Year 1 seminars
+2. Teach Year 1 statistics labs
+3. Co-supervise Bachelor and Master student projects.
 
 
