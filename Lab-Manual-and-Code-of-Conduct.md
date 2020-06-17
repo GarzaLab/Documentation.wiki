@@ -32,7 +32,7 @@ Research is also about **solving problems** creatively. This means you need to b
 4. failing (very common), 
 5. trying again (a must), 
 6. repeating 4 and 5 again (maybe), and 
-7. find the solution with the team.
+7. finding the solution with the team.
 
 Research is seldom an individual endeavour, hence collaborations between students and other researchers is something you need to learn. You need to become a good collaborator as well.  
 
