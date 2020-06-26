@@ -20,8 +20,10 @@ Additional Visualization Tools findable [here via NITRC](https://www.nitrc.org/s
 | [AFNI, SUMA](https://afni.nimh.nih.gov) | mature, VERY versatile | old, works best with BRIK/HEAD | |
 | [MRIcroGL](https://www.nitrc.org/projects/mricrogl) | pretty pictures, scriptable, Really fast and easy way to view volumes in 3-D, no freesurfer needed.  | Can be a little fiddly, need to make a nifti for each element you want to visualize.  |  Figure 1B [here](https://academic.oup.com/neurosurgery/article/79/2/204/2837407) and 1A [here](https://www.nature.com/articles/nature17435/figures/1) are some of the better ones I've made. |
 |[Gephi](https://gephi.org/)|create graphs| not trivial to install
-|[BrainSpace](https://brainspace.readthedocs.io/en/latest/) | Available in both Python and MATLAB. Looks good out-of-the-box. | Currently lacks simple figure custimization. | 
+|[BrainSpace](https://brainspace.readthedocs.io/en/latest/) | Available in both Python and MATLAB. Looks good out-of-the-box. | Currently lacks simple figure customization. | 
 |[BrainNet](https://www.nitrc.org/projects/bnv/)
+|[Display](https://bic-mni.github.io/)| Part of the MINC-toolkit. Maintains orientations and easy to use. MINC or NIFTI | Steep curve to learn
+|[register](https://bic-mni.github.io/)| Part of the MINC-toolkit. Compares any type of image side to side, maintaining orientations. | No tutorials
 
 Some guidelines, tools, and helpful tutorials
 | Source | Description |
