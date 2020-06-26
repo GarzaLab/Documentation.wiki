@@ -1,4 +1,4 @@
-For longitudinal data, we need to use the `twolevel_dbm.py`
+For longitudinal data, we need to use the `twolevel_dbm.py`. However, it can be used for cross-sectional data too.
 
 This is based on Cobra Lab's [](https://github.com/cobralab/twolevel_ants_dbm) but applied in ADA LAVIS.
 
