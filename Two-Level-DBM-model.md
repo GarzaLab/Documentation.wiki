@@ -8,14 +8,54 @@ Copy all your input files to an input folder. These files should be the preproce
 ```
 rsync -avze ssh --progress --ignore-existing *input_files.nii.gz username@ada.lavis.unam.mx://path/to/input_folder/
 ```
+### Download the Two Level DBM pipeline.
+
+Clone the pipeline where you want. You will add a path to your script anyway.
+
+```
+git clone https://github.com/cobralab/twolevel_ants_dbm
+```
+
+### The script
+
+Make a bash script with all the preprocessing you need. This example is from the CobraLab.
 
 
+
+```
+#!/bin/bash
+
+module load cobralab && module load minc-toolkit ANTs
+
+export PATH=/home/m/mchakrav/egarza/twolevel_ants_dbm:$PATH
+
+twolevel_dbm.py --jacobian-sigmas 0.27 0.14 --modelbuild-command ${QUARANTINE_PATH}/twolevel-dbm/niagara2-antsMultivariateTemplateConstruction2.sh \
+--cluster-type=slurm --rigid-model-target /home/m/mchakrav/egarza/Fischer344_nii_v4/Fischer344_template.nii 2level input.csv
+```
+
+Importantly, `--jacobian-sigmas` are the smoothing parameters. You need to calculate the sigmas from the FWHM. 
+This is done as such:
 
 ```
 FWHM = 2.354820 * SIGMA = 1.359556 * RMS
 
 sigma = 0.57735027 * rms = 0.42466090 * fwhm
 ```
+
+`--modelbuild-command` uses the antsMultivariateTemplateConstruction.sh
+
+`--rigid-model-target` is your atlas or template. For rat we use the Fischer now.
+
+For this example, it is a `2level`, meaning in this case longitudinal.
+
+The `input.csv` is simple to build. Each column is a factor and each row a subject. 
+
+```
+/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-10_ses-1_pp.nii.gz,/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-10_ses-2_pp.nii.gz
+/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-11_ses-1_pp.nii.gz,/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-11_ses-2_pp.nii.gz
+/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-5_ses-1_pp.nii.gz,/scratch/m/mchakrav/egarza/projects/DBM_long_test/input/sub-5_ses-2_pp.nii.gz
+```
+
 
 ```
 bash twolevel_dbm.sh
