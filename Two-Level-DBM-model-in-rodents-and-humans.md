@@ -187,9 +187,9 @@ For that we follow these steps in your PC:
 You may have noticed in your outputs from the twolevel_ants_dbm that the mask provided is an otsu mask, not appropriate for use in your model. Here we will walk through the process of registering a mask to the template produced by your dbm. As an example, I will be using mouse brains, but the procedure is the same for rats and humans.
 
 What you need:
-1. a model average, such as the DSURQE_40micron_average, henceforth referred to as "model"
-2. a mask associated with the model, such as the DSURQE_40micron_mask, henceforth referred to as "mask"
-3. the template produced from your dbm run, which can be found within your run directory at ./output/secondlevel/secondlevel_template0.nii.gz henceforth referred to as "template"
+1. a model average, such as the `Fischer atlas template`, henceforth referred to as "model"
+2. a mask associated with the model, such as the `Fischer atlas mask`, henceforth referred to as "mask"
+3. the template produced from your dbm run, which can be found within your run directory at `./output/secondlevel/secondlevel_template0.nii.gz` henceforth referred to as "template"
 
 All files must be niftis.
 
@@ -213,6 +213,12 @@ Here is the command:
 `-j` means the registration will use histogram matching
 
 `-p` means the precision will be a float
+
+My call:
+
+```
+antsRegistrationSyN.sh -d 3 -f secondlevel_template0.nii.gz -m /home/egarza/atlases/Rat/Fischer344_nii_v3/Fischer344_nii_v3/Fischer344_template.nii -o Fischer_to_template -j 1 -p f
+```
 
 Step 2: Apply the transformations garnered from Step 1 to the mask so it is fits the template
 Command:
