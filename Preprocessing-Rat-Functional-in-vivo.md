@@ -8,9 +8,11 @@ As of now, we need to specify the atlas. For rats we are using the `Fischer atla
 
 For the Anatomical image, I first run the preprocessing pipelines and copy the preprocessed image into the `data/sub*/ses*/anat/` folder for better results.
 
+Make sure the masks are binary or it will get stuck.
+
 Example:
 
 ```
-sudo docker run -it --rm -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/data:/nii_inputs:ro -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/derivatives/rabies:/outputs -v /home/egarza/atlases/Rat/Fischer344_nii_v3/Fischer344_nii_v3:/atlas gabdesgreg/rabies:latest /nii_inputs /outputs --tpattern seq --TR 2.1s --apply_despiking --disable_anat_preproc --anat_template /atlas/Fischer344_template.nii --brain_mask /atlas/Fischer344_mask.nii --WM_mask /atlas/Fischer344_TPM_WM.nii.gz --CSF_mask /atlas/Fischer344_TPM_CSF.nii.gz --vascular_mask /atlas/Fischer344_TPM_CSF.nii.gz --labels /atlas/Fischer344_labels_v3.nii
+sudo docker run -it --rm -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/data:/nii_inputs:ro -v /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba1/derivatives/rabies:/outputs -v /home/egarza/atlases/Rat/Fischer344_nii_v3/Fischer344_nii_v3:/atlas gabdesgreg/rabies:latest /nii_inputs /outputs --tpattern seq --TR 2.1s --apply_despiking --disable_anat_preproc --anat_template /atlas/Fischer344_template.nii --brain_mask /atlas/Fischer344_mask.nii --WM_mask /atlas/Fischer344_TPM_WM_bin.nii.gz --CSF_mask /atlas/Fischer344_TPM_CSF_bin.nii.gz --vascular_mask /atlas/Fischer344_TPM_CSF_bin.nii.gz --labels /atlas/Fischer344_labels_v3.nii
 ```
 
