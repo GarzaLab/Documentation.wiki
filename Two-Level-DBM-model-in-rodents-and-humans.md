@@ -239,7 +239,13 @@ Command:
 
 `-r` is your reference image.
 
-Once you have run both of these you can use convert the output, mask_on_template.nii, to a mnc with nii2mnc and use this in your statistical analyses.
+My call:
+
+```
+antsApplyTransforms -d 3 -i /home/egarza/atlases/Rat/Fischer344_nii_v3/Fischer344_nii_v3/Fischer344_mask.nii -o Mask_on_template.nii.gz -t Fischer_to_template1Warp.nii.gz -t Fischer_to_template0GenericAffine.mat -n GenericLabel --verbose -r /home/egarza/atlases/Rat/Fischer344_nii_v3/Fischer344_nii_v3/Fischer344_template.nii
+```
+
+Once you have run both of these you can use convert the `output`, `mask_on_template.nii`, to a `mnc` with `nii2mnc` and use this in your statistical analyses.
 
 ## Checking your mask
 
