@@ -3,6 +3,20 @@ Otherwise, I prefer to include registration using `antsRegistration`
 
 This is an example from a T1w FLASH for DBM.
 
+### New version
+
+Gabriel Devenyi from the CobraLab supports this solution.
+
+Create a new `antsMultivariateTemplateConstruction2_rigidaverage.sh` from the original.
+
+The new version will have the following modifications:
+1. Remove the Sharpen command on 275
+2. Write `--interpolation BSpline[5]` to every `${WARP}` line
+
+The resulting image is the average.
+
+## Old version
+
 Transform the nifti (Bruker2Nifti) to MNC. Separate the time using `fslsplit`, then use ants.
 
 `fslsplit rat.nii.gz -t`
