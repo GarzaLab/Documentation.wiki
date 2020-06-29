@@ -13,7 +13,13 @@ The new version will have the following modifications:
 1. Remove the Sharpen command on 275
 2. Write `--interpolation BSpline[5]` to every `${WARP}` line
 
-The resulting image is the average.
+The call:
+
+```
+antsMultivariateTemplateConstruction2_rigidaverage.sh -d 3 -a 0 -e 0 -n 0 -m MI  -t Rigid -o derivatives/sub-5/ses-1/preproc/testi2.nii.gz derivatives/sub-5/ses-1/preproc/split?.nii.gz
+```
+
+The resulting image is the average `-o`.
 
 ## Old version
 
