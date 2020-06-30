@@ -13,6 +13,12 @@ The new version will have the following modifications:
 1. Remove the Sharpen command on 275
 2. Write `--interpolation BSpline[5]` to every `${WARP}` line
 
+Pad the Fischer atlas:
+
+```
+ImageMath 3 Fischer344_template_pad.mnc PadImage Fischer344_template.mnc 20
+```
+
 The call:
 
 ```
