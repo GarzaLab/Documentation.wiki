@@ -45,6 +45,38 @@ Example:
 ```
 brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw Model20p_bids.xlsx
 ```
+Here is the output tree. Your data needs to be similar to this otherwise it won't run:
+
+```
+data
+├── sub-10
+│   ├── ses-1
+│   │   ├── anat
+│   │   │   ├── sub-10_ses-1_T1w.json
+│   │   │   ├── sub-10_ses-1_T1w.nii.gz
+│   │   │   ├── sub-10_ses-1_T2w.json
+│   │   │   └── sub-10_ses-1_T2w.nii.gz
+│   │   ├── fmap
+│   │   │   ├── sub-10_ses-1_fieldmap.json
+│   │   │   ├── sub-10_ses-1_fieldmap.nii.gz
+│   │   │   └── sub-10_ses-1_magnitude.nii.gz
+│   │   └── func
+│   │       ├── sub-10_ses-1_task-rest_run-1_bold.json
+│   │       └── sub-10_ses-1_task-rest_run-1_bold.nii.gz
+│   └── ses-2
+│       ├── anat
+│       │   ├── sub-10_ses-2_T1w.json
+│       │   ├── sub-10_ses-2_T1w.nii.gz
+│       │   ├── sub-10_ses-2_T2w.json
+│       │   └── sub-10_ses-2_T2w.nii.gz
+│       ├── fmap
+│       │   ├── sub-10_ses-2_fieldmap.json
+│       │   ├── sub-10_ses-2_fieldmap.nii.gz
+│       │   └── sub-10_ses-2_magnitude.nii.gz
+│       └── func
+│           ├── sub-10_ses-2_task-rest_run-1_bold.json
+│           └── sub-10_ses-2_task-rest_run-1_bold.nii.gz
+```
 
 ## Averaging repetitions to improve SNR.
 
@@ -53,7 +85,7 @@ Use this guide:
 [https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
 
 ```
-rat-invivo-average.sh subject session
+rat-invivo-average.sh subject session modality
 ```
 
 ## Run N4 Bias Field Correction
