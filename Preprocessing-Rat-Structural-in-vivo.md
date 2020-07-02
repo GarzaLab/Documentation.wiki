@@ -47,7 +47,7 @@ brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw 
 
 Use this guide:
 
-[](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
+[https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
 
 
 
