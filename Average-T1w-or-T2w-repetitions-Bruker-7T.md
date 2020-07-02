@@ -1,4 +1,4 @@
-Because no 2 images are alike, you need to first register as good as possible before averaging brains.
+Because no 2 images are alike, you need to first register them as good as possible before averaging brains.
 
 You need to have installed:
 
@@ -10,13 +10,15 @@ This is an example from a T1w FLASH for DBM.
 
 Gabriel Devenyi from the CobraLab supports this solution.
 
-Create a new `antsMultivariateTemplateConstruction2_rigidaverage.sh` from the original.
+Create a new `antsMultivariateTemplateConstruction2_rigidaverage.sh` from the original. 
 
 The new version will have the following modifications:
 1. Remove the Sharpen command on 275
 2. Write `--interpolation BSpline[5]` to every `${WARP}` line
 
-Pad the Fischer atlas:
+Or just download my version from [here](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm). You can copy it in your ANTs directory for easiness of use.
+
+Pad the Fischer atlas (if you are using that one):
 
 ```
 ImageMath 3 Fischer344_template_pad.mnc PadImage Fischer344_template.mnc 20
