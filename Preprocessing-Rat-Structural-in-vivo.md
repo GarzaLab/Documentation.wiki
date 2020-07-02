@@ -115,8 +115,18 @@ Your files should be ready, with a mask.
 This files can now go to the Two Level DBM.
 
 
+## Loop it
 
+Average 3 subjects with 2 sessions each.
 
+```
+for i in data/sub-*; do rat-invivo-average.sh $(basename $i) ses-1 T1w; bash rat-invivo-average.sh $(basename $i) ses-2 T1w; done
+```
+Preprocess 3 subjects with 2 sessions each.
+
+```
+for i in data/sub-*; do echo bash rat-preprocessing-v6.sh derivatives/$(basename $i)/ses-1/preproc/average.mnc derivatives/$(basename $i)/ses-1/preproc/$(basename $i)_ses-1_pp.mnc; bash rat-preprocessing-v6.sh derivatives/$(basename $i)/ses-2/preproc/average.mnc derivatives/$(basename $i)/ses-2/preproc/$(basename $i)_ses-2_pp.mnc
+```
 
 
 
