@@ -8,6 +8,9 @@ This preprocessing will prepare the data for the MBM pydpiper aka Deformation Br
 2. Averaging repetitions to improve SNR.
 3. Run N4 Bias Field Correction
 
+## Download the scripts
+
+[https://github.com/GarzaLab/scripts/tree/master/rodent_dbm](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm)
 
 ## Bruker to NIFTI  BIDS format
 
@@ -48,6 +51,29 @@ brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw 
 Use this guide:
 
 [https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
+
+```
+rat-invivo-average.sh subject session
+```
+
+## Run N4 Bias Field Correction
+
+Remember you need to pad the Fischer atlas if you are using that one:
+
+`ImageMath 3 Fischer344_template_pad.mnc PadImage Fischer344_template.mnc 20`
+
+The run the preprocessing script in your `average.mnc` file for each subject.
+
+```
+rat-preprocessing-v6.sh input.mnc output.mnc
+```
+
+Your files should be ready, with a mask.
+
+
+
+
+
 
 
 
