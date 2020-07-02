@@ -43,5 +43,11 @@ Example:
 brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw Model20p_bids.xlsx
 ```
 
+## Averaging repetitions to improve SNR.
+
+Use this guide:
+
+[](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
+
 
 
