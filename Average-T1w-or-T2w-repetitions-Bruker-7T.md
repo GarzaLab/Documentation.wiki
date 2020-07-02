@@ -18,14 +18,6 @@ The new version will have the following modifications:
 
 Or just download my version from [here](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm). You can copy it in your ANTs directory for easiness of use.
 
-The call:
-
-```
-antsMultivariateTemplateConstruction2_rigidaverage.sh -d 3 -a 0 -e 0 -n 0 -m MI  -t Rigid -o derivatives/sub-5/ses-1/preproc/average derivatives/sub-5/ses-1/preproc/split?.nii.gz
-```
-
-The resulting image is the average `-o`.
-
 The script that will take care of this is located [here](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm).
 
 Files were prepared with `brkraw` and the structure should be as such:
