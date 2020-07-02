@@ -18,12 +18,6 @@ The new version will have the following modifications:
 
 Or just download my version from [here](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm). You can copy it in your ANTs directory for easiness of use.
 
-Pad the Fischer atlas (if you are using that one):
-
-```
-ImageMath 3 Fischer344_template_pad.mnc PadImage Fischer344_template.mnc 20
-```
-
 The call:
 
 ```
@@ -32,76 +26,50 @@ antsMultivariateTemplateConstruction2_rigidaverage.sh -d 3 -a 0 -e 0 -n 0 -m MI 
 
 The resulting image is the average `-o`.
 
-Example Script. Files were prepared with `brkraw`:
+The script that will take care of this is located [here](https://github.com/GarzaLab/scripts/tree/master/rodent_dbm).
+
+Files were prepared with `brkraw` and the structure should be as such:
 
 ```
-#!/bin/bash
-
-# Dependencies: ANTs
-#USAGE
-#First, duplicate dicom folder to "dicom" inside the subject/session folder.
-# Terminal windows should be in the project's main folder.
-
-# For convert you need patches
-#https://github.com/BIC-MNI/ILT/commit/41480099fb50a5c827107aa1b0ad9e130135b69f
-#https://github.com/BIC-MNI/ILT/commit/23dde3063c6dcb08bd3f23e7db4280cfbdd6a3e9
-#using no longer supported perl bits
-
-#preproc_2.sh subject session
-
-if [ $# -eq 0 ];then
-
-	echo "usage: "$0" subject session";
-
-	exit 0;
-
-else
-
-tmpdir=$(mktemp -d)
-project=$PWD
-
-subject=$1
-session=$2
-
-## Create derivatives directory 
-##
-if [ ! -d ${project}/derivatives ] ; then
-mkdir -p ${project}/derivatives;
-fi
-
-##########################################################################
-#Prepare and average volumes
-##########################################################################
-
-
-# Split 4D file (2 3D volumes)
-
-if [ ! -d ${project}/derivatives${subject}/${session}/preproc ] ; then
-mkdir -p ${project}/derivatives/${subject}/${session}/preproc;
-fi
-
-ImageMath 4 ${project}/derivatives/${subject}/${session}/preproc/split.nii.gz TimeSeriesDisassemble ${project}/data/${subject}/${session}/anat/${subject}_${session}_T1w.nii.gz
-
-antsMultivariateTemplateConstruction2_rigidaverage.sh -d 3 -a 0 -e 0 -n 0 -m MI -t Rigid -o ${project}/derivatives/${subject}/${session}/preproc/average ${project}/derivatives/${subject}/${session}/preproc/split*.nii.gz
-
-cp -v ${project}/derivatives/${subject}/${session}/preproc/averagetemplate0.nii.gz ${project}/derivatives/${subject}/${session}/preproc/average.nii.gz
-
-nii2mnc ${project}/derivatives/${subject}/${session}/preproc/average.nii.gz ${project}/derivatives/${subject}/${session}/preproc/average.mnc
-
-mincpik -scale 20 -t ${project}/derivatives/${subject}/${session}/preproc/average.mnc ${project}/derivatives/${subject}/${session}/preproc/${subject}_${session}_average.jpg
-
-rm -rf $tmpdir
-
-fi
+data
+├── sub-10
+│   ├── ses-1
+│   │   ├── anat
+│   │   │   ├── sub-10_ses-1_T1w.json
+│   │   │   ├── sub-10_ses-1_T1w.nii.gz
+│   │   │   ├── sub-10_ses-1_T2w.json
+│   │   │   └── sub-10_ses-1_T2w.nii.gz
+│   │   ├── fmap
+│   │   │   ├── sub-10_ses-1_fieldmap.json
+│   │   │   ├── sub-10_ses-1_fieldmap.nii.gz
+│   │   │   └── sub-10_ses-1_magnitude.nii.gz
+│   │   └── func
+│   │       ├── sub-10_ses-1_task-rest_run-1_bold.json
+│   │       └── sub-10_ses-1_task-rest_run-1_bold.nii.gz
+│   └── ses-2
+│       ├── anat
+│       │   ├── sub-10_ses-2_T1w.json
+│       │   ├── sub-10_ses-2_T1w.nii.gz
+│       │   ├── sub-10_ses-2_T2w.json
+│       │   └── sub-10_ses-2_T2w.nii.gz
+│       ├── fmap
+│       │   ├── sub-10_ses-2_fieldmap.json
+│       │   ├── sub-10_ses-2_fieldmap.nii.gz
+│       │   └── sub-10_ses-2_magnitude.nii.gz
+│       └── func
+│           ├── sub-10_ses-2_task-rest_run-1_bold.json
+│           └── sub-10_ses-2_task-rest_run-1_bold.nii.gz
 ```
 
-To run:
+Run the script inside your `project` folder with `data` in a similar structure as the tree above. In this example I'm using the data shown above:
 
 ```
-bash preproc2.sh sub-5 ses-1
+bash rat-invivo-average.sh sub-5 ses-1
 ```
 
 Outputs:
+
+The script will create a folder called `derivatives/sub-5/ses-1/preproc` with the following important files:
 
 ```
 average.mnc
@@ -109,7 +77,7 @@ average.nii.gz
 average.jpg
 ```
 
-The `average.mnc` file goes to the next preprocessing step.
+The `average.mnc` file goes to the next preprocessing step. Check the [Preprocessing](https://github.com/GarzaLab/Documentation/wiki/Preprocessing-Rat-Structural-in-vivo).
 
 ## Old version
 
