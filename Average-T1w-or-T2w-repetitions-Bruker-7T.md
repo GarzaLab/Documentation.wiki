@@ -56,7 +56,7 @@ data
 Run the script inside your `project` folder with `data` in a similar structure as the tree above. In this example I'm using the data shown above:
 
 ```
-bash rat-invivo-average.sh sub-5 ses-1
+bash rat-invivo-average.sh sub-5 ses-1 T1w
 ```
 
 Outputs:
