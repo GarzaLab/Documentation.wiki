@@ -47,6 +47,8 @@ brkraw bids_convert -j Model20p_bids.json -o Model20p_bids --ignore-rescale raw 
 ```
 Here is the output tree. Your data needs to be similar to this otherwise it won't run:
 
+`Model20p_bids/data`
+
 ```
 data
 ├── sub-10
@@ -85,7 +87,7 @@ Use this guide:
 [https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T](https://github.com/GarzaLab/Documentation/wiki/Average-T1w-or-T2w-repetitions-Bruker-7T)
 
 ```
-rat-invivo-average.sh subject session modality
+bash rat-invivo-average.sh subject session modality
 ```
 
 ## Run N4 Bias Field Correction
@@ -94,14 +96,23 @@ Remember you need to pad the Fischer atlas if you are using that one:
 
 `ImageMath 3 Fischer344_template_pad.mnc PadImage Fischer344_template.mnc 20`
 
-The run the preprocessing script in your `average.mnc` file for each subject.
+The run the preprocessing script in your `average.mnc` file for each subject. 
+
+The Average script should've created the folder `derivatives/${subject}/${session}/preproc`. I suggest you run the following script with the output pointing to the same folder.
 
 ```
-rat-preprocessing-v6.sh input.mnc output.mnc
+bash rat-preprocessing-v6.sh input.mnc output.mnc
+```
+
+For example:
+
+```
+bash rat-preprocessing-v6.sh /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba_DBM/derivatives/sub-5/ses-1/preproc/average.mnc /media/egarza/Elements2/projects/INB/GARZALAB/Pilotos/Prueba_DBM/derivatives/sub-5/ses-1/preproc/sub-5_ses-1_pp.mnc
 ```
 
 Your files should be ready, with a mask.
 
+This files can now go to the Two Level DBM.
 
 
 
