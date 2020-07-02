@@ -1,6 +1,6 @@
 # Preprocessing Rat Structural in-vivo
 
-This preprocessing is for the 3D FLASH T2w sequence with 2 repetitions 160 m^3 obtained with Paravision 6.
+This preprocessing is for the 3D FLASH T2w sequence with 2 repetitions 160 m^3 obtained with Paravision 6. However, any number of repetitions would work as the script does not care.
 
 This preprocessing will prepare the data for the MBM pydpiper aka Deformation Brain Morphometry pipeline.
 
