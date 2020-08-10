@@ -30,7 +30,7 @@ Although there is a way of forcing pydeface to overwrite the original data with 
 
 Our preferred approach is to review the data for any errors or deletion of important data before deleting the original files, and finally renaming the defaced files. 
 
-```
+```bash
 for file in data/sub-???/ses-*/anat/*defaced.nii.gz; do
     mv --force $file ${file/_defaced/}
 done
@@ -42,7 +42,7 @@ When wanting to deface a dataset with a large number of subjects and sessions, r
 ### Installation
 Because of the nature of HPCs, we don't have superuser permissions in ADA and thus are unable to install software. 
 Fortunately, FSL is already installed as a module and pydeface can be installed locally for the user: 
-``` 
+```bash
 module load python37/3.7.6
 pip install --user pydeface
 ```
@@ -63,12 +63,13 @@ To take advantage of the multiprocessing and run pydeface on several subjects pa
 
 ##### List of subjects 
 First, a text file with the paths to all the subjects (to be processed) must be created so the different processes can be managed and scheduled. When wanting to deface only a subset of participants, we recommend to create a full list of the subjects and subset the processes in later steps.
+
 `ls data/sub-???/ses-*/anat/*.nii.gz > deface_list.txt`
 
 ##### Script 
 The processes or tasks are submitted in a batch job with a bash script. The creation of these scripts is beyond the scope of this wiki, but here is an example of a working batch job script that loads the modules, parcels through the list, and schedules the tasks saving a log in a specified directory. 
 
-```
+```bash
 #! /bin/bash
 #$ -S /bin/bash
 #$ -N pydeface
@@ -100,12 +101,13 @@ Following BIDS, the script would be saved under `data/code/pydeface.SGE`. Person
 ##### Running 
 The user can now send the batch job with the `qsub` commnand. The `-t` flag must be used to specify the lines in the list (subject paths) to be run as tasks. This can be either the complete list or a subset of it: 
 
-`qsub -t 1-100 data/code/pydeface.SGE/` 
+`qsub -t 1-100 data/code/pydeface.SGE` 
 
 ##### Job supervision 
 SGE will receive the batch job and assign an ID to it. The tasks will be managed and scheduled according to the disponibility of the resources. Each task enlisted by the `-t` flag in the qsub submission will be a participant. To see the status of the job and its tasks the user can use the `qstat` command. 
 
-The logs of specific tasks can be reviewed in real-time with the job id and the task number: 
+The logs of specific tasks can be reviewed in real-time with the job id and the task number:
+
 `tail -f logs/pydeface.o23455.1`
 
 ##### BIDS compliance
