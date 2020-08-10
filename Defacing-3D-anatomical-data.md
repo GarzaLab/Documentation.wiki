@@ -48,7 +48,7 @@ pip install --user pydeface
 ```
 
 ### Usage
-There are ways to run pydeface, or any program/script in ADA: by `qlogin` or `qsub`. 
+There are two ways to run pydeface, or any program/script in ADA: by `qlogin` or `qsub`. 
 
 #### Qlogin
 When there is no need to run several subjects in parallel and/or the user wants to run the program interactively, they can do so by `qlogin`. 
